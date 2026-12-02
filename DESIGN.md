@@ -24,3 +24,7 @@ This revision supersedes the original Hall layout while preserving its palette a
 - All-Time Ten defaults to ten posters in five desktop columns. Both Hall and Library offer a list view. Library defaults to full-width rows, with text/details left and score/rank right.
 - Center page headings. English descriptions run one or two desktop lines, with natural mobile wrapping. Metadata and user-authored memories retain their language.
 - Annual analysis, management and settings are operate/read surfaces: clear structure, factual counts, real empty states and no ambient movement behind forms.
+
+## Mobile navigation — 2 December 2026
+
+At widths up to 768px, the header is one compact row: wordmark on the left and a gold menu icon with a 44px target on the right. The navigation and Add title live in a dark disclosure panel below the header, with a subtle border and gold current-page state. Opening it does not move the Hall layout. Desktop navigation remains inline.

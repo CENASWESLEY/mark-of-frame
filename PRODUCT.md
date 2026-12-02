@@ -80,3 +80,7 @@ The user wants this project available in their ChatGPT Sites library, using JSON
 ## Confirmed revision — 28 November 2026
 
 - The existing static application also runs on GitHub Pages under `/mark-of-frame/`. GitHub Actions builds and publishes only `dist/`, never the raw TypeScript source. Relative build assets and a browser artwork prefix support both project subpaths and root-hosted Sites. Hash routes and JSON storage remain unchanged; Pages does not add authentication or synchronization.
+
+## Confirmed revision — 2 December 2026
+
+- At widths up to 768px, the header keeps the wordmark on the left and a menu icon on the right. Navigation and Add title appear in a compact disclosure panel. Choosing a link, clicking outside, pressing Escape or leaving the menu with the keyboard closes it. Escape returns focus to the toggle; desktop navigation stays visible as before.
